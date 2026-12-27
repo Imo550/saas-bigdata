@@ -1,0 +1,200 @@
+{"restaurant_id": "R-001", "name": "Maki Kasbah", "city": "Oujda", "category": "sushi", "latitude": 34.67741, "longitude": -1.87548}
+{"restaurant_id": "R-002", "name": "Maki Andalous", "city": "Casablanca", "category": "sushi", "latitude": 33.54541, "longitude": -7.58823}
+{"restaurant_id": "R-003", "name": "Snack Zellige", "city": "Casablanca", "category": "tacos", "latitude": 33.58096, "longitude": -7.57552}
+{"restaurant_id": "R-004", "name": "Four a Bois Medina", "city": "Fes", "category": "pizza", "latitude": 34.00874, "longitude": -4.96658}
+{"restaurant_id": "R-005", "name": "Pizzeria Zellige", "city": "Casablanca", "category": "pizza", "latitude": 33.60255, "longitude": -7.57853}
+{"restaurant_id": "R-006", "name": "Sushi Palmier", "city": "Casablanca", "category": "sushi", "latitude": 33.58475, "longitude": -7.6123}
+{"restaurant_id": "R-007", "name": "Burger Andalous", "city": "Tanger", "category": "burger", "latitude": 35.7724, "longitude": -5.85912}
+{"restaurant_id": "R-008", "name": "Snack Corniche", "city": "Casablanca", "category": "tacos", "latitude": 33.56375, "longitude": -7.61482}
+{"restaurant_id": "R-009", "name": "Four a Bois Amande", "city": "Marrakech", "category": "pizza", "latitude": 31.66944, "longitude": -7.9559}
+{"restaurant_id": "R-010", "name": "Tacos Olivier", "city": "Marrakech", "category": "tacos", "latitude": 31.63105, "longitude": -7.98553}
+{"restaurant_id": "R-011", "name": "Maki Oasis", "city": "Rabat", "category": "sushi", "latitude": 34.04873, "longitude": -6.86309}
+{"restaurant_id": "R-012", "name": "Douceurs Olivier", "city": "Casablanca", "category": "patisserie", "latitude": 33.56574, "longitude": -7.56713}
+{"restaurant_id": "R-013", "name": "Burger Atlas", "city": "Casablanca", "category": "burger", "latitude": 33.56126, "longitude": -7.61726}
+{"restaurant_id": "R-014", "name": "Tajine Fontaine", "city": "Casablanca", "category": "marocain", "latitude": 33.55042, "longitude": -7.58014}
+{"restaurant_id": "R-015", "name": "Tacos Kasbah", "city": "Fes", "category": "tacos", "latitude": 34.03813, "longitude": -4.98668}
+{"restaurant_id": "R-016", "name": "Four a Bois Oasis", "city": "Marrakech", "category": "pizza", "latitude": 31.66589, "longitude": -8.0074}
+{"restaurant_id": "R-017", "name": "Riad Andalous", "city": "Meknes", "category": "marocain", "latitude": 33.90518, "longitude": -5.57879}
+{"restaurant_id": "R-018", "name": "Tacos Kasbah", "city": "Rabat", "category": "tacos", "latitude": 34.05545, "longitude": -6.86869}
+{"restaurant_id": "R-019", "name": "Tacos Argan", "city": "Agadir", "category": "tacos", "latitude": 30.45712, "longitude": -9.56571}
+{"restaurant_id": "R-020", "name": "Tacos Medina", "city": "Meknes", "category": "tacos", "latitude": 33.86122, "longitude": -5.58546}
+{"restaurant_id": "R-021", "name": "Four a Bois Olivier", "city": "Rabat", "category": "pizza", "latitude": 34.04328, "longitude": -6.83302}
+{"restaurant_id": "R-022", "name": "Tajine Medina", "city": "Casablanca", "category": "marocain", "latitude": 33.60708, "longitude": -7.60451}
+{"restaurant_id": "R-023", "name": "Four a Bois Argan", "city": "Casablanca", "category": "pizza", "latitude": 33.61143, "longitude": -7.55953}
+{"restaurant_id": "R-024", "name": "Tajine Marina", "city": "Casablanca", "category": "marocain", "latitude": 33.56422, "longitude": -7.55403}
+{"restaurant_id": "R-025", "name": "Snack Atlas", "city": "Casablanca", "category": "tacos", "latitude": 33.55561, "longitude": -7.60336}
+{"restaurant_id": "R-026", "name": "Dar Kasbah", "city": "Casablanca", "category": "marocain", "latitude": 33.59453, "longitude": -7.60429}
+{"restaurant_id": "R-027", "name": "Grill Jasmin", "city": "Casablanca", "category": "burger", "latitude": 33.57797, "longitude": -7.57207}
+{"restaurant_id": "R-028", "name": "Pizzeria Oasis", "city": "Casablanca", "category": "pizza", "latitude": 33.53609, "longitude": -7.58799}
+{"restaurant_id": "R-029", "name": "Tajine Kasbah", "city": "Casablanca", "category": "marocain", "latitude": 33.5354, "longitude": -7.58355}
+{"restaurant_id": "R-030", "name": "Snack Soleil", "city": "Meknes", "category": "tacos", "latitude": 33.87264, "longitude": -5.55362}
+{"restaurant_id": "R-031", "name": "Pizzeria Andalous", "city": "Marrakech", "category": "pizza", "latitude": 31.63293, "longitude": -7.96817}
+{"restaurant_id": "R-032", "name": "Douceurs Marina", "city": "Casablanca", "category": "patisserie", "latitude": 33.59603, "longitude": -7.61154}
+{"restaurant_id": "R-033", "name": "Four a Bois Argan", "city": "Oujda", "category": "pizza", "latitude": 34.66251, "longitude": -1.92342}
+{"restaurant_id": "R-034", "name": "Patisserie Andalous", "city": "Casablanca", "category": "patisserie", "latitude": 33.57734, "longitude": -7.57778}
+{"restaurant_id": "R-035", "name": "Douceurs Olivier", "city": "Marrakech", "category": "patisserie", "latitude": 31.64014, "longitude": -7.96074}
+{"restaurant_id": "R-036", "name": "Tacos Safran", "city": "Casablanca", "category": "tacos", "latitude": 33.57074, "longitude": -7.55218}
+{"restaurant_id": "R-037", "name": "Dar Soleil", "city": "Meknes", "category": "marocain", "latitude": 33.91008, "longitude": -5.55851}
+{"restaurant_id": "R-038", "name": "Grill Olivier", "city": "Agadir", "category": "burger", "latitude": 30.4567, "longitude": -9.60812}
+{"restaurant_id": "R-039", "name": "Maki Fontaine", "city": "Marrakech", "category": "sushi", "latitude": 31.65442, "longitude": -7.94934}
+{"restaurant_id": "R-040", "name": "Riad Jasmin", "city": "Fes", "category": "marocain", "latitude": 34.00576, "longitude": -5.00746}
+{"restaurant_id": "R-041", "name": "Sushi Menara", "city": "Marrakech", "category": "sushi", "latitude": 31.6546, "longitude": -7.9543}
+{"restaurant_id": "R-042", "name": "Dar Andalous", "city": "Casablanca", "category": "marocain", "latitude": 33.53984, "longitude": -7.59998}
+{"restaurant_id": "R-043", "name": "Dar Oasis", "city": "Casablanca", "category": "marocain", "latitude": 33.613, "longitude": -7.62833}
+{"restaurant_id": "R-044", "name": "Four a Bois Medina", "city": "Agadir", "category": "pizza", "latitude": 30.46424, "longitude": -9.60765}
+{"restaurant_id": "R-045", "name": "Patisserie Horizon", "city": "Casablanca", "category": "patisserie", "latitude": 33.54149, "longitude": -7.61845}
+{"restaurant_id": "R-046", "name": "Snack Kasbah", "city": "Casablanca", "category": "tacos", "latitude": 33.53643, "longitude": -7.58238}
+{"restaurant_id": "R-047", "name": "Burger Kasbah", "city": "Marrakech", "category": "burger", "latitude": 31.61312, "longitude": -7.99825}
+{"restaurant_id": "R-048", "name": "Four a Bois Jasmin", "city": "Rabat", "category": "pizza", "latitude": 34.05899, "longitude": -6.83121}
+{"restaurant_id": "R-049", "name": "Grill Argan", "city": "Tanger", "category": "burger", "latitude": 35.74795, "longitude": -5.81221}
+{"restaurant_id": "R-050", "name": "Tajine Andalous", "city": "Marrakech", "category": "marocain", "latitude": 31.64726, "longitude": -8.01874}
+{"restaurant_id": "R-051", "name": "Tacos Andalous", "city": "Rabat", "category": "tacos", "latitude": 33.98317, "longitude": -6.87226}
+{"restaurant_id": "R-052", "name": "Tajine Atlas", "city": "Rabat", "category": "marocain", "latitude": 34.04825, "longitude": -6.87651}
+{"restaurant_id": "R-053", "name": "Tacos Safran", "city": "Meknes", "category": "tacos", "latitude": 33.86362, "longitude": -5.5085}
+{"restaurant_id": "R-054", "name": "Sushi Soleil", "city": "Fes", "category": "sushi", "latitude": 34.01411, "longitude": -5.01618}
+{"restaurant_id": "R-055", "name": "Four a Bois Amande", "city": "Casablanca", "category": "pizza", "latitude": 33.54278, "longitude": -7.58828}
+{"restaurant_id": "R-056", "name": "Grill Menara", "city": "Meknes", "category": "burger", "latitude": 33.8601, "longitude": -5.52498}
+{"restaurant_id": "R-057", "name": "Four a Bois Kasbah", "city": "Agadir", "category": "pizza", "latitude": 30.40902, "longitude": -9.58513}
+{"restaurant_id": "R-058", "name": "Four a Bois Horizon", "city": "Casablanca", "category": "pizza", "latitude": 33.57803, "longitude": -7.60398}
+{"restaurant_id": "R-059", "name": "Grill Soleil", "city": "Oujda", "category": "burger", "latitude": 34.66649, "longitude": -1.93288}
+{"restaurant_id": "R-060", "name": "Maki Menara", "city": "Rabat", "category": "sushi", "latitude": 34.01368, "longitude": -6.81734}
+{"restaurant_id": "R-061", "name": "Tacos Zellige", "city": "Marrakech", "category": "tacos", "latitude": 31.64894, "longitude": -7.96855}
+{"restaurant_id": "R-062", "name": "Four a Bois Olivier", "city": "Fes", "category": "pizza", "latitude": 34.05995, "longitude": -5.0147}
+{"restaurant_id": "R-063", "name": "Grill Marina", "city": "Tanger", "category": "burger", "latitude": 35.73113, "longitude": -5.82385}
+{"restaurant_id": "R-064", "name": "Tacos Fontaine", "city": "Casablanca", "category": "tacos", "latitude": 33.59489, "longitude": -7.60837}
+{"restaurant_id": "R-065", "name": "Tajine Soleil", "city": "Oujda", "category": "marocain", "latitude": 34.67336, "longitude": -1.90462}
+{"restaurant_id": "R-066", "name": "Snack Olivier", "city": "Agadir", "category": "tacos", "latitude": 30.3954, "longitude": -9.57673}
+{"restaurant_id": "R-067", "name": "Sushi Argan", "city": "Casablanca", "category": "sushi", "latitude": 33.56127, "longitude": -7.60336}
+{"restaurant_id": "R-068", "name": "Patisserie Atlas", "city": "Tanger", "category": "patisserie", "latitude": 35.74086, "longitude": -5.81786}
+{"restaurant_id": "R-069", "name": "Grill Olivier", "city": "Casablanca", "category": "burger", "latitude": 33.53404, "longitude": -7.56922}
+{"restaurant_id": "R-070", "name": "Tajine Marina", "city": "Fes", "category": "marocain", "latitude": 34.01923, "longitude": -4.97792}
+{"restaurant_id": "R-071", "name": "Grill Menara", "city": "Tanger", "category": "burger", "latitude": 35.72582, "longitude": -5.81861}
+{"restaurant_id": "R-072", "name": "Sushi Oasis", "city": "Marrakech", "category": "sushi", "latitude": 31.60197, "longitude": -7.94331}
+{"restaurant_id": "R-073", "name": "Patisserie Andalous", "city": "Marrakech", "category": "patisserie", "latitude": 31.64594, "longitude": -8.01436}
+{"restaurant_id": "R-074", "name": "Tacos Oasis", "city": "Casablanca", "category": "tacos", "latitude": 33.53536, "longitude": -7.55468}
+{"restaurant_id": "R-075", "name": "Pizzeria Amande", "city": "Fes", "category": "pizza", "latitude": 34.04573, "longitude": -5.013}
+{"restaurant_id": "R-076", "name": "Snack Marina", "city": "Rabat", "category": "tacos", "latitude": 34.01997, "longitude": -6.85544}
+{"restaurant_id": "R-077", "name": "Snack Palmier", "city": "Casablanca", "category": "tacos", "latitude": 33.53484, "longitude": -7.56508}
+{"restaurant_id": "R-078", "name": "Snack Jasmin", "city": "Marrakech", "category": "tacos", "latitude": 31.6189, "longitude": -7.98012}
+{"restaurant_id": "R-079", "name": "Riad Corniche", "city": "Fes", "category": "marocain", "latitude": 34.05117, "longitude": -4.98866}
+{"restaurant_id": "R-080", "name": "Maki Amande", "city": "Marrakech", "category": "sushi", "latitude": 31.63881, "longitude": -7.95286}
+{"restaurant_id": "R-081", "name": "Douceurs Amande", "city": "Marrakech", "category": "patisserie", "latitude": 31.61493, "longitude": -7.99393}
+{"restaurant_id": "R-082", "name": "Pizzeria Marina", "city": "Rabat", "category": "pizza", "latitude": 34.05802, "longitude": -6.80476}
+{"restaurant_id": "R-083", "name": "Patisserie Atlas", "city": "Rabat", "category": "patisserie", "latitude": 34.018, "longitude": -6.86483}
+{"restaurant_id": "R-084", "name": "Sushi Horizon", "city": "Casablanca", "category": "sushi", "latitude": 33.55, "longitude": -7.56089}
+{"restaurant_id": "R-085", "name": "Tajine Amande", "city": "Rabat", "category": "marocain", "latitude": 33.99184, "longitude": -6.82732}
+{"restaurant_id": "R-086", "name": "Grill Soleil", "city": "Tanger", "category": "burger", "latitude": 35.76212, "longitude": -5.81591}
+{"restaurant_id": "R-087", "name": "Pizzeria Palmier", "city": "Marrakech", "category": "pizza", "latitude": 31.6, "longitude": -7.95583}
+{"restaurant_id": "R-088", "name": "Dar Medina", "city": "Casablanca", "category": "marocain", "latitude": 33.55553, "longitude": -7.60585}
+{"restaurant_id": "R-089", "name": "Burger Marina", "city": "Rabat", "category": "burger", "latitude": 34.05795, "longitude": -6.82616}
+{"restaurant_id": "R-090", "name": "Pizzeria Andalous", "city": "Oujda", "category": "pizza", "latitude": 34.69684, "longitude": -1.88849}
+{"restaurant_id": "R-091", "name": "Riad Amande", "city": "Marrakech", "category": "marocain", "latitude": 31.66249, "longitude": -7.9445}
+{"restaurant_id": "R-092", "name": "Snack Fontaine", "city": "Rabat", "category": "tacos", "latitude": 33.98826, "longitude": -6.82717}
+{"restaurant_id": "R-093", "name": "Snack Palmier", "city": "Rabat", "category": "tacos", "latitude": 34.03809, "longitude": -6.87838}
+{"restaurant_id": "R-094", "name": "Pizzeria Menara", "city": "Agadir", "category": "pizza", "latitude": 30.43468, "longitude": -9.58173}
+{"restaurant_id": "R-095", "name": "Dar Horizon", "city": "Casablanca", "category": "marocain", "latitude": 33.54841, "longitude": -7.56448}
+{"restaurant_id": "R-096", "name": "Snack Jasmin", "city": "Casablanca", "category": "tacos", "latitude": 33.59975, "longitude": -7.61615}
+{"restaurant_id": "R-097", "name": "Snack Argan", "city": "Casablanca", "category": "tacos", "latitude": 33.56985, "longitude": -7.60074}
+{"restaurant_id": "R-098", "name": "Four a Bois Zellige", "city": "Casablanca", "category": "pizza", "latitude": 33.60791, "longitude": -7.58508}
+{"restaurant_id": "R-099", "name": "Sushi Jasmin", "city": "Agadir", "category": "sushi", "latitude": 30.39707, "longitude": -9.63179}
+{"restaurant_id": "R-100", "name": "Tajine Andalous", "city": "Casablanca", "category": "marocain", "latitude": 33.54231, "longitude": -7.61351}
+{"restaurant_id": "R-101", "name": "Snack Atlas", "city": "Fes", "category": "tacos", "latitude": 34.03685, "longitude": -5.02871}
+{"restaurant_id": "R-102", "name": "Grill Kasbah", "city": "Tanger", "category": "burger", "latitude": 35.77863, "longitude": -5.84214}
+{"restaurant_id": "R-103", "name": "Maki Marina", "city": "Fes", "category": "sushi", "latitude": 34.06034, "longitude": -5.00125}
+{"restaurant_id": "R-104", "name": "Pizzeria Fontaine", "city": "Agadir", "category": "pizza", "latitude": 30.40561, "longitude": -9.60938}
+{"restaurant_id": "R-105", "name": "Tacos Fontaine", "city": "Rabat", "category": "tacos", "latitude": 34.007, "longitude": -6.86121}
+{"restaurant_id": "R-106", "name": "Riad Zellige", "city": "Meknes", "category": "marocain", "latitude": 33.88118, "longitude": -5.52122}
+{"restaurant_id": "R-107", "name": "Sushi Marina", "city": "Rabat", "category": "sushi", "latitude": 34.00464, "longitude": -6.87516}
+{"restaurant_id": "R-108", "name": "Four a Bois Oasis", "city": "Casablanca", "category": "pizza", "latitude": 33.564, "longitude": -7.57816}
+{"restaurant_id": "R-109", "name": "Riad Amande", "city": "Rabat", "category": "marocain", "latitude": 34.02416, "longitude": -6.86935}
+{"restaurant_id": "R-110", "name": "Burger Medina", "city": "Casablanca", "category": "burger", "latitude": 33.59301, "longitude": -7.62411}
+{"restaurant_id": "R-111", "name": "Dar Olivier", "city": "Rabat", "category": "marocain", "latitude": 34.03828, "longitude": -6.85704}
+{"restaurant_id": "R-112", "name": "Maki Zellige", "city": "Casablanca", "category": "sushi", "latitude": 33.58834, "longitude": -7.5978}
+{"restaurant_id": "R-113", "name": "Maki Argan", "city": "Rabat", "category": "sushi", "latitude": 33.9842, "longitude": -6.86166}
+{"restaurant_id": "R-114", "name": "Pizzeria Oasis", "city": "Agadir", "category": "pizza", "latitude": 30.43487, "longitude": -9.59086}
+{"restaurant_id": "R-115", "name": "Sushi Amande", "city": "Tanger", "category": "sushi", "latitude": 35.79514, "longitude": -5.84322}
+{"restaurant_id": "R-116", "name": "Four a Bois Palmier", "city": "Rabat", "category": "pizza", "latitude": 34.00447, "longitude": -6.81275}
+{"restaurant_id": "R-117", "name": "Tacos Horizon", "city": "Casablanca", "category": "tacos", "latitude": 33.54287, "longitude": -7.60032}
+{"restaurant_id": "R-118", "name": "Four a Bois Oasis", "city": "Agadir", "category": "pizza", "latitude": 30.45194, "longitude": -9.57368}
+{"restaurant_id": "R-119", "name": "Tacos Safran", "city": "Agadir", "category": "tacos", "latitude": 30.40353, "longitude": -9.61709}
+{"restaurant_id": "R-120", "name": "Grill Menara", "city": "Casablanca", "category": "burger", "latitude": 33.53986, "longitude": -7.61639}
+{"restaurant_id": "R-121", "name": "Burger Fontaine", "city": "Tanger", "category": "burger", "latitude": 35.72876, "longitude": -5.83821}
+{"restaurant_id": "R-122", "name": "Riad Zellige", "city": "Fes", "category": "marocain", "latitude": 34.06037, "longitude": -4.99906}
+{"restaurant_id": "R-123", "name": "Patisserie Amande", "city": "Tanger", "category": "patisserie", "latitude": 35.72326, "longitude": -5.86671}
+{"restaurant_id": "R-124", "name": "Riad Jasmin", "city": "Marrakech", "category": "marocain", "latitude": 31.59008, "longitude": -7.97168}
+{"restaurant_id": "R-125", "name": "Four a Bois Corniche", "city": "Meknes", "category": "pizza", "latitude": 33.92435, "longitude": -5.52908}
+{"restaurant_id": "R-126", "name": "Pizzeria Amande", "city": "Casablanca", "category": "pizza", "latitude": 33.59872, "longitude": -7.58647}
+{"restaurant_id": "R-127", "name": "Snack Zellige", "city": "Rabat", "category": "tacos", "latitude": 33.9879, "longitude": -6.87908}
+{"restaurant_id": "R-128", "name": "Dar Andalous", "city": "Marrakech", "category": "marocain", "latitude": 31.60845, "longitude": -7.97637}
+{"restaurant_id": "R-129", "name": "Maki Soleil", "city": "Oujda", "category": "sushi", "latitude": 34.66371, "longitude": -1.89691}
+{"restaurant_id": "R-130", "name": "Pizzeria Atlas", "city": "Casablanca", "category": "pizza", "latitude": 33.56065, "longitude": -7.56997}
+{"restaurant_id": "R-131", "name": "Burger Olivier", "city": "Casablanca", "category": "burger", "latitude": 33.54716, "longitude": -7.58579}
+{"restaurant_id": "R-132", "name": "Four a Bois Corniche", "city": "Oujda", "category": "pizza", "latitude": 34.71866, "longitude": -1.90876}
+{"restaurant_id": "R-133", "name": "Snack Horizon", "city": "Fes", "category": "tacos", "latitude": 34.06851, "longitude": -5.03364}
+{"restaurant_id": "R-134", "name": "Dar Marina", "city": "Tanger", "category": "marocain", "latitude": 35.73854, "longitude": -5.84382}
+{"restaurant_id": "R-135", "name": "Snack Andalous", "city": "Oujda", "category": "tacos", "latitude": 34.66595, "longitude": -1.9061}
+{"restaurant_id": "R-136", "name": "Douceurs Andalous", "city": "Tanger", "category": "patisserie", "latitude": 35.77666, "longitude": -5.82681}
+{"restaurant_id": "R-137", "name": "Snack Andalous", "city": "Meknes", "category": "tacos", "latitude": 33.90208, "longitude": -5.54709}
+{"restaurant_id": "R-138", "name": "Dar Corniche", "city": "Rabat", "category": "marocain", "latitude": 33.99107, "longitude": -6.83256}
+{"restaurant_id": "R-139", "name": "Snack Marina", "city": "Tanger", "category": "tacos", "latitude": 35.72112, "longitude": -5.82532}
+{"restaurant_id": "R-140", "name": "Douceurs Atlas", "city": "Agadir", "category": "patisserie", "latitude": 30.42333, "longitude": -9.62838}
+{"restaurant_id": "R-141", "name": "Snack Zellige", "city": "Agadir", "category": "tacos", "latitude": 30.45258, "longitude": -9.57044}
+{"restaurant_id": "R-142", "name": "Douceurs Zellige", "city": "Tanger", "category": "patisserie", "latitude": 35.77773, "longitude": -5.80753}
+{"restaurant_id": "R-143", "name": "Snack Amande", "city": "Fes", "category": "tacos", "latitude": 34.01682, "longitude": -5.01525}
+{"restaurant_id": "R-144", "name": "Pizzeria Jasmin", "city": "Casablanca", "category": "pizza", "latitude": 33.55017, "longitude": -7.57388}
+{"restaurant_id": "R-145", "name": "Riad Safran", "city": "Tanger", "category": "marocain", "latitude": 35.78891, "longitude": -5.82082}
+{"restaurant_id": "R-146", "name": "Pizzeria Safran", "city": "Tanger", "category": "pizza", "latitude": 35.75031, "longitude": -5.82588}
+{"restaurant_id": "R-147", "name": "Riad Fontaine", "city": "Marrakech", "category": "marocain", "latitude": 31.63256, "longitude": -7.99086}
+{"restaurant_id": "R-148", "name": "Snack Safran", "city": "Casablanca", "category": "tacos", "latitude": 33.54715, "longitude": -7.60564}
+{"restaurant_id": "R-149", "name": "Dar Kasbah", "city": "Marrakech", "category": "marocain", "latitude": 31.60309, "longitude": -7.98666}
+{"restaurant_id": "R-150", "name": "Riad Soleil", "city": "Marrakech", "category": "marocain", "latitude": 31.64041, "longitude": -7.96663}
+{"restaurant_id": "R-151", "name": "Tajine Medina", "city": "Marrakech", "category": "marocain", "latitude": 31.65347, "longitude": -7.97999}
+{"restaurant_id": "R-152", "name": "Riad Safran", "city": "Marrakech", "category": "marocain", "latitude": 31.66822, "longitude": -7.97075}
+{"restaurant_id": "R-153", "name": "Maki Horizon", "city": "Casablanca", "category": "sushi", "latitude": 33.56111, "longitude": -7.5506}
+{"restaurant_id": "R-154", "name": "Tajine Safran", "city": "Rabat", "category": "marocain", "latitude": 33.98198, "longitude": -6.83955}
+{"restaurant_id": "R-155", "name": "Snack Safran", "city": "Fes", "category": "tacos", "latitude": 34.03784, "longitude": -5.01007}
+{"restaurant_id": "R-156", "name": "Burger Oasis", "city": "Casablanca", "category": "burger", "latitude": 33.55199, "longitude": -7.61581}
+{"restaurant_id": "R-157", "name": "Riad Andalous", "city": "Marrakech", "category": "marocain", "latitude": 31.62434, "longitude": -8.00594}
+{"restaurant_id": "R-158", "name": "Maki Horizon", "city": "Agadir", "category": "sushi", "latitude": 30.46728, "longitude": -9.588}
+{"restaurant_id": "R-159", "name": "Snack Kasbah", "city": "Rabat", "category": "tacos", "latitude": 34.0527, "longitude": -6.87386}
+{"restaurant_id": "R-160", "name": "Four a Bois Palmier", "city": "Tanger", "category": "pizza", "latitude": 35.75637, "longitude": -5.84089}
+{"restaurant_id": "R-161", "name": "Dar Fontaine", "city": "Meknes", "category": "marocain", "latitude": 33.92229, "longitude": -5.56003}
+{"restaurant_id": "R-162", "name": "Pizzeria Menara", "city": "Casablanca", "category": "pizza", "latitude": 33.55204, "longitude": -7.59433}
+{"restaurant_id": "R-163", "name": "Patisserie Fontaine", "city": "Rabat", "category": "patisserie", "latitude": 34.04455, "longitude": -6.84771}
+{"restaurant_id": "R-164", "name": "Patisserie Atlas", "city": "Casablanca", "category": "patisserie", "latitude": 33.58796, "longitude": -7.59596}
+{"restaurant_id": "R-165", "name": "Douceurs Amande", "city": "Fes", "category": "patisserie", "latitude": 33.99801, "longitude": -5.00225}
+{"restaurant_id": "R-166", "name": "Dar Argan", "city": "Oujda", "category": "marocain", "latitude": 34.65591, "longitude": -1.89738}
+{"restaurant_id": "R-167", "name": "Tacos Argan", "city": "Marrakech", "category": "tacos", "latitude": 31.59822, "longitude": -7.945}
+{"restaurant_id": "R-168", "name": "Pizzeria Kasbah", "city": "Rabat", "category": "pizza", "latitude": 34.00155, "longitude": -6.81748}
+{"restaurant_id": "R-169", "name": "Burger Menara", "city": "Rabat", "category": "burger", "latitude": 34.05551, "longitude": -6.87554}
+{"restaurant_id": "R-170", "name": "Snack Safran", "city": "Rabat", "category": "tacos", "latitude": 34.04023, "longitude": -6.83321}
+{"restaurant_id": "R-171", "name": "Four a Bois Marina", "city": "Marrakech", "category": "pizza", "latitude": 31.59222, "longitude": -7.97233}
+{"restaurant_id": "R-172", "name": "Maki Argan", "city": "Casablanca", "category": "sushi", "latitude": 33.59218, "longitude": -7.56027}
+{"restaurant_id": "R-173", "name": "Four a Bois Andalous", "city": "Rabat", "category": "pizza", "latitude": 34.00953, "longitude": -6.84022}
+{"restaurant_id": "R-174", "name": "Douceurs Oasis", "city": "Agadir", "category": "patisserie", "latitude": 30.45758, "longitude": -9.61836}
+{"restaurant_id": "R-175", "name": "Grill Olivier", "city": "Meknes", "category": "burger", "latitude": 33.91174, "longitude": -5.51049}
+{"restaurant_id": "R-176", "name": "Four a Bois Soleil", "city": "Casablanca", "category": "pizza", "latitude": 33.58486, "longitude": -7.58082}
+{"restaurant_id": "R-177", "name": "Tajine Oasis", "city": "Marrakech", "category": "marocain", "latitude": 31.66755, "longitude": -7.95155}
+{"restaurant_id": "R-178", "name": "Riad Atlas", "city": "Casablanca", "category": "marocain", "latitude": 33.59395, "longitude": -7.59889}
+{"restaurant_id": "R-179", "name": "Snack Amande", "city": "Rabat", "category": "tacos", "latitude": 33.9817, "longitude": -6.84853}
+{"restaurant_id": "R-180", "name": "Pizzeria Kasbah", "city": "Casablanca", "category": "pizza", "latitude": 33.57633, "longitude": -7.58622}
+{"restaurant_id": "R-181", "name": "Snack Marina", "city": "Casablanca", "category": "tacos", "latitude": 33.53328, "longitude": -7.61234}
+{"restaurant_id": "R-182", "name": "Pizzeria Medina", "city": "Fes", "category": "pizza", "latitude": 34.0498, "longitude": -4.96549}
+{"restaurant_id": "R-183", "name": "Douceurs Oasis", "city": "Casablanca", "category": "patisserie", "latitude": 33.58717, "longitude": -7.58688}
+{"restaurant_id": "R-184", "name": "Dar Kasbah", "city": "Rabat", "category": "marocain", "latitude": 33.99106, "longitude": -6.81167}
+{"restaurant_id": "R-185", "name": "Tacos Oasis", "city": "Marrakech", "category": "tacos", "latitude": 31.65304, "longitude": -8.01535}
+{"restaurant_id": "R-186", "name": "Tajine Soleil", "city": "Fes", "category": "marocain", "latitude": 33.99604, "longitude": -5.00504}
+{"restaurant_id": "R-187", "name": "Burger Kasbah", "city": "Tanger", "category": "burger", "latitude": 35.75222, "longitude": -5.84432}
+{"restaurant_id": "R-188", "name": "Riad Jasmin", "city": "Tanger", "category": "marocain", "latitude": 35.79396, "longitude": -5.84083}
+{"restaurant_id": "R-189", "name": "Pizzeria Soleil", "city": "Fes", "category": "pizza", "latitude": 34.05037, "longitude": -5.03482}
+{"restaurant_id": "R-190", "name": "Sushi Atlas", "city": "Marrakech", "category": "sushi", "latitude": 31.61249, "longitude": -7.95863}
+{"restaurant_id": "R-191", "name": "Grill Jasmin", "city": "Tanger", "category": "burger", "latitude": 35.74108, "longitude": -5.81477}
+{"restaurant_id": "R-192", "name": "Sushi Jasmin", "city": "Fes", "category": "sushi", "latitude": 34.01881, "longitude": -4.97926}
+{"restaurant_id": "R-193", "name": "Dar Oasis", "city": "Fes", "category": "marocain", "latitude": 34.00857, "longitude": -5.00941}
+{"restaurant_id": "R-194", "name": "Tacos Atlas", "city": "Casablanca", "category": "tacos", "latitude": 33.56246, "longitude": -7.5762}
+{"restaurant_id": "R-195", "name": "Tacos Jasmin", "city": "Casablanca", "category": "tacos", "latitude": 33.56031, "longitude": -7.62237}
+{"restaurant_id": "R-196", "name": "Sushi Fontaine", "city": "Agadir", "category": "sushi", "latitude": 30.39365, "longitude": -9.62009}
+{"restaurant_id": "R-197", "name": "Dar Andalous", "city": "Tanger", "category": "marocain", "latitude": 35.73147, "longitude": -5.82982}
+{"restaurant_id": "R-198", "name": "Riad Marina", "city": "Tanger", "category": "marocain", "latitude": 35.76654, "longitude": -5.83633}
+{"restaurant_id": "R-199", "name": "Pizzeria Menara", "city": "Rabat", "category": "pizza", "latitude": 34.0188, "longitude": -6.80884}
+{"restaurant_id": "R-200", "name": "Burger Fontaine", "city": "Casablanca", "category": "burger", "latitude": 33.56071, "longitude": -7.55496}

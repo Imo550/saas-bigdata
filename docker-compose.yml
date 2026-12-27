@@ -1,0 +1,119 @@
+name: saas-bigdata
+
+# Bloc commun aux conteneurs Spark (master, workers, jupyter)
+x-spark: &spark
+  image: saas-spark:3.5.8
+  environment: &spark-env
+    AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+    AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+    SPARK_PUBLIC_DNS: localhost        # liens cliquables dans les interfaces web
+
+services:
+  # ---------- Bus de messages ----------
+  kafka:
+    image: apache/kafka:3.9.1
+    hostname: kafka
+    environment:
+      CLUSTER_ID: 5L6g3nShT-eMCtK--X86sw
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller          # mode KRaft : pas de ZooKeeper
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1       # un seul broker, donc une seule copie
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"        # sinon un topic a 1 partition peut apparaitre
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms512m -Xmx512m
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --list"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+
+  # Cree le topic puis s'arrete (etat "Exited (0)" normal)
+  kafka-init:
+    image: apache/kafka:3.9.1
+    depends_on:
+      kafka: { condition: service_healthy }
+    command: >
+      /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092
+      --create --if-not-exists --topic orders --partitions 3 --replication-factor 1
+
+  # ---------- Stockage objet S3 ----------
+  # Silo = fork communautaire de MinIO (les images officielles minio/minio ont ete retirees)
+  minio:
+    image: pgsty/silo:RELEASE.2026-11-12T00-00-00Z
+    hostname: minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MC_HOST_local: http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@minio:9000   # alias "local" pour mc
+    ports:
+      - "127.0.0.1:9100:9000"
+      - "127.0.0.1:9101:9001"
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "mc ready local"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  # Cree le bucket "lake" puis s'arrete (etat "Exited (0)" normal)
+  minio-init:
+    image: pgsty/silo:RELEASE.2026-11-12T00-00-00Z
+    depends_on:
+      minio: { condition: service_healthy }
+    environment:
+      MC_HOST_local: http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@minio:9000
+    entrypoint: ["/bin/sh", "-c", "mc mb --ignore-existing local/lake && mc ls local"]
+
+  # ---------- Cluster Spark standalone ----------
+  spark-master:
+    <<: *spark
+    build: ./docker/spark
+    hostname: spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master --host spark-master --port 7077 --webui-port 8080
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  spark-worker-1:
+    <<: *spark
+    hostname: spark-worker-1
+    depends_on: [spark-master]
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker --cores 2 --memory 2g --webui-port 8081 spark://spark-master:7077
+    ports:
+      - "127.0.0.1:8081:8081"
+
+  spark-worker-2:
+    <<: *spark
+    hostname: spark-worker-2
+    depends_on: [spark-master]
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker --cores 2 --memory 2g --webui-port 8082 spark://spark-master:7077
+    ports:
+      - "127.0.0.1:8082:8082"
+
+  # ---------- Notebook = driver Spark ----------
+  jupyter:
+    <<: *spark
+    hostname: jupyter
+    depends_on: [spark-master]
+    command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --IdentityProvider.token=''
+    ports:
+      - "127.0.0.1:8888:8888"     # Jupyter
+      - "127.0.0.1:4040:4040"     # Spark UI (visible seulement quand une SparkSession tourne)
+    volumes:
+      - ./:/work
+
+volumes:
+  kafka-data:
+  minio-data:
